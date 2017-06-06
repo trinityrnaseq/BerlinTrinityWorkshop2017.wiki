@@ -1,4 +1,4 @@
-*  [Data overview and setup](data_overview_and_setup.md) 
+*  [Data overview and setup](data_overview_and_setup) 
 *  [FASTQC, Trimmomatic, and Normalization](fastqc_trimmomatic_normalization)
 *  [Trinity Assembly](trinity_assembly)
 *  [Expression quantification](expression_quantification)

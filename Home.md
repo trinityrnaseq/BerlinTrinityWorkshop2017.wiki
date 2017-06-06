@@ -8,7 +8,7 @@
 | Monday, June 12    | morning   | Workshop Introduction |
 |                    |           | Exploring the Computational Infrastructure|
 |                    | afternoon | Unix command-line review|
-|                    |           | [Data overview and setup](data_overview_and_setup.md)
+|                    |           | [Data overview and setup](data_overview_and_setup)
 |                    |           | [Using FASTQC and Trimmomatic](fastqc_trimmomatic_normalization) |
 |                    |           |                              |
 | Tuesday, June 13   | morning   | [Trinity de novo transcriptome assembly](trinity_assembly) |
