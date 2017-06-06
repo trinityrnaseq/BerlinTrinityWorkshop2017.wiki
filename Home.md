@@ -3,9 +3,8 @@
 
 # Agenda
 
-
 | Day             | Time       | Activities |
-| -------- | ---- | ---------- | ---------- |
+| --------------- | ---------- | ---------- |
 | Monday, June 12 | 9:30-10:00 | Workshop Introduction |
 
 
