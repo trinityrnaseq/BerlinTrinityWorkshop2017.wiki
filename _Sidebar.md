@@ -1,8 +1,10 @@
-Day 1
-*  [Day_1_Morning_DenovoAssembly](Day_1_Morning_DenovoAssembly)
-*  [Day_1_Afternoon_Quantitation](Day_1_Afternoon_Quantitation)
-
-Day 2
-*  [Day_2_DiffExpression](Day_2_DiffExpression)
-*  [Day_2_FunctionalAnnotation](Day_2_FunctionalAnnotation)
-
+*  [FASTQC, Trimmomatic, and Normalization](fastqc_trimmomatic_normalization)
+*  [Trinity Assembly](trinity_assembly)
+*  [Expression quantification](expression_quantification)
+*  [Assembly QC](assembly_quality_assessment)
+*  [Samples and replicates QC](sample_and_replicate_QC)
+*  [Differential expression](diff_expression)
+*  [Expression profiling](expression_profiling)
+*  [Functional annotation](functional_annotation)
+*  [Trinotate and TrinotateWeb](trinotate)
+*  [Functional enrichment](functional_enrichment)
