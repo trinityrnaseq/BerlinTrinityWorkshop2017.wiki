@@ -3,10 +3,24 @@
 
 # Agenda
 
-| Day             | Time       | Activities |
-| --------------- | ---------- | ---------- |
-| Monday, June 12 | 9:30-10:00 | Workshop Introduction |
-
+| Day                | Time      | Activities |
+| ------------------ | --------- | ---------- |
+| Monday, June 12    | morning   | Workshop Introduction |
+|                    |           | Exploring the Computational Infrastructure|
+|                    | afternoon | Unix command-line review|
+|                    |           | Using FASTQC and Trimmomatic |
+|                    |           |                              |
+| Tuesday, June 13   | morning   | Trinity de novo transcriptome assembly |
+|                    |           | Expression quantification |
+|                    | afternoon | Assembly quality and QC samples and replicates |
+|                    |           |                                                |
+| Wednesday, June 14 | morning   | Statistical methods for differential expression analysis |
+|                    | afternoon | Transcript clustering and expression profiling |
+|                    |           |                 |
+| Thursday, June 15  | morning   | Methods for functional annotation |
+|                    | afternoon | Functional enrichment analysis |
+|                    |           |                 |
+| Friday, June 16    | morning   | Review and custom data analyses |
 
 
 
