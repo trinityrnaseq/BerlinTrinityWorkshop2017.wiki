@@ -1,7 +1,16 @@
-# Welcome to the Bern Trinity Workshop Wiki!
+# Welcome to the Berlin 2017 Trinity Workshop Wiki!
 
 
 # Agenda
+
+
+| Day             | Time       | Activities |
+| -------- | ---- | ---------- | ---------- |
+| Monday, June 12 | 9:30-10:00 | Workshop Introduction |
+
+
+
+
 
 ## Day 1:
 **Morning:  Intro to RNA-Seq and transcriptome analysis**
