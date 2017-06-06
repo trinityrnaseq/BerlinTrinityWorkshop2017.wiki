@@ -8,47 +8,19 @@
 | Monday, June 12    | morning   | Workshop Introduction |
 |                    |           | Exploring the Computational Infrastructure|
 |                    | afternoon | Unix command-line review|
-|                    |           | Using FASTQC and Trimmomatic |
+|                    |           | [Using FASTQC and Trimmomatic](fastqc_trimmomatic_normalization.md) |
 |                    |           |                              |
-| Tuesday, June 13   | morning   | Trinity de novo transcriptome assembly |
-|                    |           | Expression quantification |
-|                    | afternoon | Assembly quality and QC samples and replicates |
+| Tuesday, June 13   | morning   | [Trinity de novo transcriptome assembly](trinity_assembly.md) |
+|                    |           | [Expression quantification](expression_quantification.md) |
+|                    | afternoon | [Quality assessment for assembly](assembly_quality_assessment.md) |
+|                    |           | [QC samples and replicates](sample_and_replicate_QC.md) |
 |                    |           |                                                |
-| Wednesday, June 14 | morning   | Statistical methods for differential expression analysis |
-|                    | afternoon | Transcript clustering and expression profiling |
+| Wednesday, June 14 | morning   | [Statistical methods for differential expression analysis](diff_expression.md) |
+|                    | afternoon | [Transcript clustering and expression profiling](expression_profiling.md) |
 |                    |           |                 |
-| Thursday, June 15  | morning   | Methods for functional annotation |
-|                    | afternoon | Functional enrichment analysis |
+| Thursday, June 15  | morning   | [Methods for functional annotation](functional_annotation.md) |
+|                    | afternoon | [Trinotate and TrinotateWeb](trinotate.md) |
+|                    | afternoon | [Functional enrichment analysis](functional_enrichment.md) |
 |                    |           |                 |
 | Friday, June 16    | morning   | Review and custom data analyses |
 
-
-
-
-## Day 1:
-**Morning:  Intro to RNA-Seq and transcriptome analysis**
-*  [lecture on intro to rna-seq and the Trinity algorithm for transcript reconstruction](https://github.com/trinityrnaseq/BernWorkshop2016/wiki/docs/Day1_pt1_RNASeqAssemblyIntro.pptx)
-*  [practicals](Day_1_Morning_DenovoAssembly): 
-  *  evaluation of NGS read quality
-  *  in silico normalization of reads
-  *  trinity assembly
-
-**Afternoon: Expression Quantitation and Assembly Quality Assessment**
-*  [lecture on expression quantitation](https://github.com/trinityrnaseq/BernWorkshop2016/wiki/docs/Day1_pt2_QuantAndAssemblyAssessment.pptx)
-*  [practicals](Day_1_Afternoon_Quantitation): 
-  *  using RSEM and kallisto for expression quantitation
-  *  evaluating transcript assembly quality
-
-
-## Day 2:
-**Morning: Differential expression analysis**
-*  [lecture on differential expression analysis and the importance of statistics](https://github.com/trinityrnaseq/BernWorkshop2016/wiki/docs/Day2_pt1_DiffExpressionAnalysis.pptx)
-*  [practicals](Day_2_DiffExpression):  
-  *  using edgeR to identify DE transcripts and genes
-  *  transcript clustering
-
-**Afternoon: Transcript functional annotation and DE cluster functional enrichment studies**
-*  [lecture on transcript functional annotation](https://github.com/trinityrnaseq/BernWorkshop2016/wiki/docs/Day2_pt2_FunctionalAnnotation.pptx)
-*  [practicals](Day_2_FunctionalAnnotation):
-  *  using Trinotate to functionally annotate transcripts and genes
-  *  using goseq to identify functional enrichments of DE clusters
