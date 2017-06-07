@@ -66,17 +66,13 @@ For most of the workshop, we will be using these fastq files.
 
 ## Environment Setup
 
-For convenience, we'll use the TRINITY_HOME environmental variable that points to the directory where Trinity is installed: 
-
-    %  export TRINITY_HOME=/usr/local/src/trinityrnaseq-2.2.0
-
-and now verify that the setting took hold:
+For convenience, we'll use a pre-set TRINITY_HOME environmental variable that points to the directory where Trinity is installed: 
 
     % echo $TRINITY_HOME
 
 .
 
-    /usr/local/src/trinityrnaseq-2.2.0
+    /usr/local/src/trinityrnaseq-Trinity-v2.4.0
 
 
 
