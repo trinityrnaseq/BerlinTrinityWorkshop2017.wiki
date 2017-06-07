@@ -55,11 +55,9 @@ Note, in the context of running Trinity, it is not necessary that you manually r
 
 
 Resources to examine: 
-●	FASTQC website: http://www.bioinformatics.babraham.ac.uk/projects/fastqc/  and manual
-●	Trimmomatic website: http://www.usadellab.org/cms/?page=trimmomatic and manual.
-●	MacManes (2014) “On the optimal trimming of high-throughput mRNA sequence data.”
-○	http://www.ncbi.nlm.nih.gov/pubmed/?term=24567737
-○	pdf provided
+*	FASTQC website: http://www.bioinformatics.babraham.ac.uk/projects/fastqc/  and manual
+*	Trimmomatic website: http://www.usadellab.org/cms/?page=trimmomatic and manual.
+*	MacManes (2014) “On the optimal trimming of high-throughput mRNA sequence data.	http://www.ncbi.nlm.nih.gov/pubmed/?term=24567737
 
 
 ##  In silico read normalization
