@@ -14,7 +14,7 @@ Let's start with one of the wt37 fastq pairs like so:
              --transcripts Trinity.fasta  \
              --output_prefix wt37_rep1 \
              --est_method RSEM  --aln_method bowtie \
-             --trinity_mode --coordsort_bam \
+             --trinity_mode \
              --output_dir wt37_rep1_rsem \
              --prep_reference
 
@@ -394,7 +394,7 @@ Try setting up IGV on your machine by visiting [the IGV website](http://software
 
 Let's aim to view the earlier bowtie2-aligned reads to our Trinity assembly within IGV. IGV (like most other tools that view or otherwise analyze bam files) require a coordinate-sorted bam file (as opposed to the earlier name-sorted version).  Make a coordinate-sorted version like so:
 
-    %  samtools sort bowtie2.nameSorted.bam bowtie2.coordSorted
+    %  samtools sort bowtie2.nameSorted.bam -o bowtie2.coordSorted.bam
 
 and then index the bam file (generating a corresponding .bai file):
 
