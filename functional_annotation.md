@@ -5,6 +5,7 @@ Now we have a bunch of transcript sequences and have identified some subset of t
 Let's make sure that we're back in our 'workspace' directory:
 
     % cd ~/workspace
+
     % pwd
 
 .
