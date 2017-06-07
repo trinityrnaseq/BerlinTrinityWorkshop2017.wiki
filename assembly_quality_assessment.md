@@ -196,15 +196,15 @@ Try setting up IGV on your machine by visiting [the IGV website](http://software
 
 Let's aim to view the earlier bowtie2-aligned reads to our Trinity assembly within IGV. IGV (like most other tools that view or otherwise analyze bam files) require a coordinate-sorted bam file (as opposed to the earlier name-sorted version).  Make a coordinate-sorted version like so:
 
-%  samtools sort bowtie2.nameSorted.bam bowtie2.coordSorted
+    %  samtools sort bowtie2.nameSorted.bam -o bowtie2.coordSorted.bam
 
 and then index the bam file (generating a corresponding .bai file):
 
-%  samtools index  bowtie2.coordSorted.bam
+    %  samtools index  bowtie2.coordSorted.bam
 
 also index the fasta file (generating a corresponding .fai file) using a different command:
 
-% samtools faidx Trinity.fasta
+    % samtools faidx Trinity.fasta
 
 Download the following data files from your apache link for viewing locally in IGV:
 
