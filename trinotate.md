@@ -120,9 +120,7 @@ TrinotateWeb is web-based software and runs locally on the same hardware we've b
 
 Visit your TrinotateWeb portal from your existing apache connection like so:
 
-    http://http://binfservapp05.unibe.ch:${YOUR_PORT_NUMBER}/cgi-bin
-
-    
+    http://${YOUR_IP_ADDRESS}:${YOUR_PORT_NUMBER}/cgi-bin/index.cgi
 
 You should see a web form like so:
 
