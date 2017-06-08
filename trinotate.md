@@ -147,9 +147,10 @@ We will explore TrinotateWeb functionality together as a group.
 Import these clusters of transcripts into the Trinotate database like so:
 
     %  /usr/local/src/Trinotate/util/transcript_expression/import_transcript_clusters.pl \
-          --sqlite ../Trinotate/Trinotate.sqlite \
+          --sqlite Trinotate.sqlite \
           --group_name DE_all_vs_all \
-          --analysis_name diffExpr.P1e-3_C2.matrix.RData.clusters_fixed_P_60 diffExpr.P1e-3_C2.matrix.RData.clusters_fixed_P_60/*matrix
+          --analysis_name diffExpr.P1e-3_C2.matrix.RData.clusters_fixed_P_60 \
+             ../edgeR_trans/diffExpr.P1e-3_C2.matrix.RData.clusters_fixed_P_60/*matrix
 
 
 Now, if you revisit your TrinotateWeb portal, you should find an entry for this set of clusters having been loaded and available for inspection.
