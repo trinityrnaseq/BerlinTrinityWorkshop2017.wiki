@@ -135,8 +135,7 @@ The signalP and tmhmm software tools are very useful for predicting signal pepti
 
 To predict signal peptides, run signalP like so:
 
-    %  /usr/local/bin/signalp-4.1/signalp \
-       -f short -n signalp.out Trinity.fasta.transdecoder.pep > sigP.log
+    %  signalp -f short -n signalp.out Trinity.fasta.transdecoder.pep > sigP.log
 
 Take a look at the output file:
 
@@ -155,8 +154,7 @@ Take a look at the output file:
 
 To predict transmembrane domain predictions, run tmhmm like so:
 
-    %  /usr/local/bin/tmhmm-2.0c/bin/tmhmm \
-          --short < Trinity.fasta.transdecoder.pep > tmhmm.out
+    %  tmhmm --short < Trinity.fasta.transdecoder.pep > tmhmm.out
 
 Take a look at the output:
 
