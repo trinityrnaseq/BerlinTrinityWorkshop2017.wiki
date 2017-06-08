@@ -25,7 +25,13 @@ and take a look at the output file:
 
 Now that we have our list of transcript-to-GO assignment mappings, let's now explore functional enrichments of our DE transcripts.
 
-We'll use the GOseq software to test for GO enrichment.  One of the key merits of GOseq is that it takes into account biases in transcript feature lengths according to functional categories (some functional categories have many long or short proteins, which biases their representation as detected in DE data).  Generate a file containing the lengths of each of our assembled transcripts like so:
+We'll use the GOseq software to test for GO enrichment.  
+
+First, let's return to the edgeR_trans/ directory where our DE results exist:
+
+    % cd ~/edgeR_trans
+
+One of the key merits of GOseq is that it takes into account biases in transcript feature lengths according to functional categories (some functional categories have many long or short proteins, which biases their representation as detected in DE data).  Generate a file containing the lengths of each of our assembled transcripts like so:
 
     % $TRINITY_HOME/util/misc/fasta_seq_length.pl \
          ../Trinity.fasta > Trinity.seqLengths
@@ -52,7 +58,7 @@ Now, run GOseq on those transcripts that were defined as differentially expresse
           --samples ../samples.txt \
           -P 1e-3 -C 2 \
           --examine_GO_enrichment \
-          --GO_annots Trinotate.xls.gene_ontology --gene_lengths Trinity.seqLengths
+          --GO_annots ../Trinotate/Trinotate.xls.gene_ontology --gene_lengths Trinity.seqLengths
 
 
 See which files were just generated as a result:
