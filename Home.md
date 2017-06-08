@@ -7,7 +7,7 @@
 | ------------------ | --------- | ---------- |
 | Monday, June 12    | morning   | Workshop Introduction |
 |                    |           | Exploring the Computational Infrastructure|
-|                    | afternoon | Unix command-line review|
+|                    | afternoon | [Unix command-line review](unix_intro_tutorial)|
 |                    |           | [Data overview and setup](data_overview_and_setup)
 |                    |           | [Using FASTQC and Trimmomatic](fastqc_trimmomatic_normalization) |
 |                    |           |                              |
