@@ -1,5 +1,7 @@
 # Welcome to the Berlin 2017 Trinity Workshop Wiki!
 
+Visit <http://34.223.228.45/ws.html> to access our AWS computational resources.
+
 
 # Agenda
 
