@@ -569,7 +569,36 @@ Add any text you'd like. At the bottom of the screen, you'll see a menu of optio
 
 Verify this file now exists in your directory and view it to verify its contents.
 
+## File Compression 
 
+The 'gzip' and 'gunzip' utilities can be used for compressing and decompressing files.  Compressing files saves disk space, particularly for large text files (eg. large numbers of next generation read sequences)
+
+To compress a file:
+
+    %  gzip science.txt
+
+This will generate a compressed version of the file as 'science.txt.gz' with a '.gz' extension.
+
+>How much space does this file consume on the file system? (hint: ls -l)
+
+To decompress such a file, use the 'gunzip' utility:
+
+    % gunzip science.txt.gz
+
+and you'll see that it is restored.
+
+>How much space does the decompressed file consume?  Do you notice space savings via compression?
+
+
+## Command-line retrieval of files from the web:
+
+Sometimes you have a URL to a large file that you want to retrieve from the command line.  There are handy utilities for doing this, including 'wget' and 'curl'.  You'll see these used often in bioinformatics.
+
+For example, say we have a file on an ftp site that we want to retrieve from the command line (ex. ftp://ftp.broadinstitute.org/pub/users/bhaas/example_file.txt), we could pull it down using 'wget' like so:
+
+    % wget ftp://ftp.broadinstitute.org/pub/users/bhaas/example_file.txt
+
+Does this file now appear in your working directory?  Can you view the contents?
 
 
 ## Manual for unix tools (man pages)
