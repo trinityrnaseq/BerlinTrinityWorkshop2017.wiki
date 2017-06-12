@@ -108,7 +108,7 @@ To demonstrate this, we'll copy a file that already exists in our home area to o
 
 >Check that you're currently in your 'mydir' directory (hint: 'use pwd'). If you're not currently in your 'mydir' directory, then be sure to cd to it (hint: 'cd ~/mydir' ).
 
-    % cp ~/resources/science.txt .
+    % cp ~/shared_ro/science.txt .
 
 The above command will copy the 'science.txt' file from our ~/resources (the 'resources' directory in our home directory '~') to our current directory ('.'), which should be 'mydir'.
 
