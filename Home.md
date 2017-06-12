@@ -27,3 +27,28 @@ Visit <http://34.223.228.45/ws.html> to access our AWS computational resources.
 |                    |           |                 |
 | Friday, June 16    | morning   | Review and custom data analyses |
 
+# Misc notes
+
+## Downloading files from SRA:
+
+
+fastq-dump --defline-seq '@$sn[_$rn]/$ri' --split-files -X 5 -Z  SRR390728
+
+## Extracting the top 1 million fastq records from a large gzipped fastq file:
+
+    % gunzip -c your_1.fastq.gz | head -n4000000 | gzip > your_1.1M.fastq.gz
+
+
+   from: https://biowize.wordpress.com/2015/03/26/the-fastest-darn-fastq-decoupling-procedure-i-ever-done-seen/
+
+   paste - - - - - - - - < reads-int.fastq \
+    | tee >(cut -f 1-4 | tr '\t' '\n' > reads-1.fastq) \
+    | cut -f 5-8 | tr '\t' '\n' > reads-2.fastq
+
+
+## Windows-users: 
+
+"Get that linux feeling ... on windows"
+  cygwin: <https://www.cygwin.com/>
+
+
