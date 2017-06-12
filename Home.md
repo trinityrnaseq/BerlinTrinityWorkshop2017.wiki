@@ -7,11 +7,11 @@ Visit <http://34.223.228.45/ws.html> to access our AWS computational resources.
 
 | Day                | Time      | Activities |
 | ------------------ | --------- | ---------- |
-| Monday, June 12    | morning   | Workshop Introduction [-slides-](docs/1_IntroToTrinityRNASeq.pptx)|
-|                    |           | Exploring the Computational Infrastructure|
+| Monday, June 12    | morning   | Workshop Introduction [-slides-](docs/1_IntroToTrinityRNASeq.pdf)|
+|                    |           | Exploring the Computational Infrastructure [-slides-](docs/2_ExploreComputationalInfrastructure.pdf)|
 |                    | afternoon | [Unix command-line review](unix_intro_tutorial)|
 |                    |           | [Data overview and setup](data_overview_and_setup)
-|                    |           | [Using FASTQC and Trimmomatic](fastqc_trimmomatic_normalization) |
+|                    |           | [Using FASTQC and Trimmomatic](fastqc_trimmomatic_normalization) [-slides-](docs/3_Fastqc_and_trimmomatic.pdf)|
 |                    |           |                              |
 | Tuesday, June 13   | morning   | [Trinity de novo transcriptome assembly](trinity_assembly) |
 |                    |           | [Expression quantification](expression_quantification) |
