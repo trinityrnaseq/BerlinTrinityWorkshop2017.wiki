@@ -7,7 +7,7 @@ Visit <http://34.223.228.45/ws.html> to access our AWS computational resources.
 
 | Day                | Time      | Activities |
 | ------------------ | --------- | ---------- |
-| Monday, June 12    | morning   | Workshop Introduction [slides](docs/1_IntroToTrinityRNASeq.pptx)|
+| Monday, June 12    | morning   | Workshop Introduction [<slides>](docs/1_IntroToTrinityRNASeq.pptx)|
 |                    |           | Exploring the Computational Infrastructure|
 |                    | afternoon | [Unix command-line review](unix_intro_tutorial)|
 |                    |           | [Data overview and setup](data_overview_and_setup)
