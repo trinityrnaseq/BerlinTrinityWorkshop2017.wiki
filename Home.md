@@ -14,15 +14,15 @@ Visit <http://34.223.228.45/ws.html> to access our AWS computational resources.
 |                    |           | [Data overview and setup](data_overview_and_setup)
 |                    |           | [Using FASTQC and Trimmomatic](fastqc_trimmomatic_normalization) [-slides-](docs/3_Fastqc_and_trimmomatic.pdf)|
 |                    |           |                              |
-| Tuesday, June 13   | morning   | [Trinity de novo transcriptome assembly](trinity_assembly) |
-|                    |           | [Expression quantification](expression_quantification) |
-|                    | afternoon | [Quality assessment for assembly](assembly_quality_assessment) |
+| Tuesday, June 13   | morning   | [Trinity de novo transcriptome assembly](trinity_assembly) [-slides-](docs/4_TrinityAssembly.pdf)|
+|                    |           | [Expression quantification](expression_quantification) [-slides-](5_ExpressionQuantification.pdf)|
+|                    | afternoon | [Quality assessment for assembly](assembly_quality_assessment) [-slides-](docs/6_AssemblyQualityAssessment.pdf)|
 |                    |           | [QC samples and replicates](sample_and_replicate_QC) |
 |                    |           |                                                |
-| Wednesday, June 14 | morning   | [Statistical methods for differential expression analysis](diff_expression) |
+| Wednesday, June 14 | morning   | [Statistical methods for differential expression analysis](diff_expression) [-slides-](docs/7_DifferentialExpression.pdf)|
 |                    | afternoon | [Transcript clustering and expression profiling](expression_profiling) |
 |                    |           |                 |
-| Thursday, June 15  | morning   | [Methods for functional annotation](functional_annotation) |
+| Thursday, June 15  | morning   | [Methods for functional annotation](functional_annotation) [-slides-](8_FunctionalAnnotation.pdf) |
 |                    | afternoon | [Trinotate and TrinotateWeb](trinotate) |
 |                    | afternoon | [Functional enrichment analysis](functional_enrichment) |
 |                    |           |                 |
