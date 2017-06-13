@@ -50,7 +50,7 @@ Now, to de-interleave and generate the two separate fastq files for the 'left' a
 
 ## Just for fun, here's an example where the entire process is piped together (most complicated command I've every written in linux)
 
-   fastq-dump --defline-seq '@$sn[_$rn]/$ri' --split-files -X 5 -Z  SRR390728 | \
+    % fastq-dump --defline-seq '@$sn[_$rn]/$ri' --split-files -X 5 -Z  SRR390728 | \
       paste - - - - - - - - | \
       head -n1000000 | \
       tee >(cut -f 1-4 | tr '\t' '\n' | gzip > reads-1.fastq.gz) | \
