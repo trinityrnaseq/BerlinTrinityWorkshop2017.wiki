@@ -31,19 +31,30 @@ Visit <http://34.223.228.45/ws.html> to access our AWS computational resources.
 
 ## Downloading files from SRA:
 
+The command below will generate an 'interleaved' fastq file, where record 1 is followed immediately by record 2, and we'll extract the top 1M read pairs (which = 8M top lines due to the interleaving).
 
-fastq-dump --defline-seq '@$sn[_$rn]/$ri' --split-files -X 5 -Z  SRR390728
+>below, we retrieve SRA accession: SRR390728 and use the -X 5 parameter to simply limit the number of reads in this small example.  When you run it with your sample of interest, use your SRR-value and do not use the -X 5 parameter.
 
-## Extracting the top 1 million fastq records from a large gzipped fastq file:
+    % fastq-dump --defline-seq '@$sn[_$rn]/$ri' --split-files -X 5 -Z  SRR390728 | \
+           head -n8000000 | gzip > SRR390728.interleaved.fastq.gz
 
-    % gunzip -c your_1.fastq.gz | head -n4000000 | gzip > your_1.1M.fastq.gz
+Now, to de-interleave and generate the two separate fastq files for the 'left' and 'right' read mates, we can do the following:
+
+    % gunzip -c SRR390728.interleaved.fastq.gz | \
+      paste - - - - - - - - | \
+      tee >(cut -f 1-4 | tr '\t' '\n' | gzip > SRR390728_1.fastq.gz) | \
+      cut -f 5-8 | tr '\t' '\n' | gzip -c > SRR390728_2.fastq.gz
+
+>above is adapted from: https://biowize.wordpress.com/2015/03/26/the-fastest-darn-fastq-decoupling-procedure-i-ever-done-seen/
 
 
-   from: https://biowize.wordpress.com/2015/03/26/the-fastest-darn-fastq-decoupling-procedure-i-ever-done-seen/
+## Just for fun, here's an example where the entire process is piped together (most complicated command I've every written in linux)
 
-   paste - - - - - - - - < reads-int.fastq \
-    | tee >(cut -f 1-4 | tr '\t' '\n' > reads-1.fastq) \
-    | cut -f 5-8 | tr '\t' '\n' > reads-2.fastq
+   fastq-dump --defline-seq '@$sn[_$rn]/$ri' --split-files -X 5 -Z  SRR390728 | \
+      paste - - - - - - - - | \
+      head -n1000000 | \
+      tee >(cut -f 1-4 | tr '\t' '\n' | gzip > reads-1.fastq.gz) | \
+      cut -f 5-8 | tr '\t' '\n' | gzip -c > reads-2.fastq.gz
 
 
 ## Windows-users: 
