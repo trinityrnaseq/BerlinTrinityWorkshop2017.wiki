@@ -315,5 +315,14 @@ In addition to the transcript count matrix we created earlier, let's now create 
 
 You should now find files 'Trinity_genes.counts.matrix' and 'Trinity_genes.TMM.EXPR.matrix' in your workspace area.  We'll use these later when we perform differential expression analysis at both the transcript and at the gene levels separately.
 
+# Running this with your own data, using a samples.txt file
+
+## Expression quantitation:
+ %  $TRINITY_HOME/util/align_and_estimate_abundance.pl --seqType fq \
+             --samples_file samples.txt \
+             --transcripts Trinity.fasta  \
+             --est_method kallisto \
+             --trinity_mode  
+             
 
 
