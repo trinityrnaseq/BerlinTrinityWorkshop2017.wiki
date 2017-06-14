@@ -589,6 +589,21 @@ and you'll see that it is restored.
 
 >How much space does the decompressed file consume?  Do you notice space savings via compression?
 
+You can easily 'cat' or 'less' gzipped files using the handy 'zcat' or 'zless' utilities.
+
+Try
+
+    %  zcat science.txt.gz
+
+and then
+
+    % zless science.txt.gz
+
+
+These are very convenient, but instead, you could use 'gunzip -c' to decompress the contents of the file and output it to standard output, capturing it by the 'less' utility using pipes:
+
+    % gunzip -c science.txt.gz |  less
+
 
 ## Command-line retrieval of files from the web:
 
@@ -608,4 +623,37 @@ To access the manual for unix commands, use the 'man' command.  For example:
     % man cat
 
 which will open up the manual in your default pager (which would be 'more' or 'less'), and you can explore the documentation for that command.
+
+## The 'screen' utility
+
+The 'screen' utility is useful for encapsulating your running environment in a protected shell such that you can detach from your environment but keep it alive and running well on the server, allowing you to later reattach to it and continue working as if you never left it in the first place.
+
+To start a screen session, type:
+
+    %  screen -S name
+
+where 'name' is the name you want to give to your session.
+
+After you do some work and have some processes running, you can detach from the screen session safely using the following combination:
+
+    %    cntrl-a, d
+
+To check if you're within a screen session, since it's not at all obvious when you are, you can check to see if there is an environmental variable 'STY' set.  Any time you're within a screen session, this value will be set to the name of the screen session.
+
+    %  echo $STY
+
+If you're outside of a screen session and want to see what screen sessions are currently detached and running, you can type:
+
+    %  screen -ls
+
+To resume any session, type:
+
+    %  screen -r session_name
+
+where 'session_name' is the name of the session that you want to reattach to.
+
+To exit a screen session, simply type 'exit' from within the session (instead of detaching from it).
+
+
+
 
