@@ -15,7 +15,7 @@ Visit <http://34.223.228.45/ws.html> to access our AWS computational resources.
 |                    |           | [Using FASTQC and Trimmomatic](fastqc_trimmomatic_normalization) [-slides-](docs/3_Fastqc_and_trimmomatic.pdf)|
 |                    |           |                              |
 | Tuesday, June 13   | morning   | [Trinity de novo transcriptome assembly](trinity_assembly) [-slides-](docs/4_TrinityAssembly.pdf)|
-|                    |           | [Expression quantification](expression_quantification) [-slides-](5_ExpressionQuantification.pdf)|
+|                    |           | [Expression quantification](expression_quantification) [-slides-](docs/5_ExpressionQuantification.pdf)|
 |                    | afternoon | [Quality assessment for assembly](assembly_quality_assessment) [-slides-](docs/6_AssemblyQualityAssessment.pdf)|
 |                    |           | [QC samples and replicates](sample_and_replicate_QC) |
 |                    |           |                                                |
