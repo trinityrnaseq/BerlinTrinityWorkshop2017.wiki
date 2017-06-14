@@ -322,7 +322,8 @@ You should now find files 'Trinity_genes.counts.matrix' and 'Trinity_genes.TMM.E
              --samples_file samples.txt \
              --transcripts Trinity.fasta  \
              --est_method kallisto \
-             --trinity_mode  
+             --trinity_mode  \
+             --prep_reference
              
 
 
