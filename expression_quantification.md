@@ -347,4 +347,6 @@ Run the 'find' command to locate the output files containing the expression data
 
 Now, build a matrix using that 'quant_files.txt' containing list of abundance files.
 
-    %  $TRINITY_HOME/util/abundance_estimates_to_matrix.pl  --est_method kallisto --name_sample_by_basedir --quant_files quant_files.txt
+    %  $TRINITY_HOME/util/abundance_estimates_to_matrix.pl  \
+        --est_method kallisto --name_sample_by_basedir \
+        --quant_files quant_files.txt
