@@ -336,14 +336,14 @@ Next align the reads to the Trinity assembly and generate a readname-sorted bam 
 
     % bowtie2 --local --no-unal -x Trinity.fasta -q \
          -1 replicate.left.fastq -2 replicate.right.fastq \
-        | samtools view -Sb - | samtools sort -o replicate.bowtie2.nameSorted.bam
+        | samtools view -Sb - | samtools sort -o replicate.bowtie2.coordSorted.bam
 
 
 ## Creating the expression and count matrices via --samples_file style execution:
 
 Run the 'find' command to locate the output files containing the expression data:
 
-    % find cond_* -name "*abundance.tsv" | tee quant_files.txt
+    % find rep_dir_prefix* -name "*abundance.tsv" | tee quant_files.txt
 
 Now, build a matrix using that 'quant_files.txt' containing list of abundance files.
 
