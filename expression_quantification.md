@@ -349,4 +349,8 @@ Now, build a matrix using that 'quant_files.txt' containing list of abundance fi
 
     %  $TRINITY_HOME/util/abundance_estimates_to_matrix.pl  \
         --est_method kallisto --name_sample_by_basedir \
-        --quant_files quant_files.txt
+        --quant_files quant_files.txt \
+        --out_prefix  isoforms
+
+>Note, you can do the same for the 'genes' files, use --out_prefix genes
+
