@@ -318,7 +318,7 @@ You should now find files 'Trinity_genes.counts.matrix' and 'Trinity_genes.TMM.E
 # Running this with your own data, using a samples.txt file
 
 ## Expression quantitation:
- %  $TRINITY_HOME/util/align_and_estimate_abundance.pl --seqType fq \
+    %  $TRINITY_HOME/util/align_and_estimate_abundance.pl --seqType fq \
              --samples_file samples.txt \
              --transcripts Trinity.fasta  \
              --est_method kallisto \
