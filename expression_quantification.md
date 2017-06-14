@@ -325,5 +325,18 @@ You should now find files 'Trinity_genes.counts.matrix' and 'Trinity_genes.TMM.E
              --trinity_mode  \
              --prep_reference
              
+## Bowtie alignment for use with IGV:
+For those replicates that you want to view in IGV, you'll need to run bowtie on them separately.
+First build the bowtie index for your Trinity.fasta file:
+
+    % bowtie2-build Trinity.fasta Trinity.fasta
+
+Next align the reads to the Trinity assembly and generate a readname-sorted bam file:
+    (replicate.left.fastq and replicate.right.fastq should correspond to your replicate paired-end files of interest)
+
+    % bowtie2 --local --no-unal -x Trinity.fasta -q \
+         -1 replicate.left.fastq -2 replicate.right.fastq \
+        | samtools view -Sb - | samtools sort -o replicate.bowtie2.nameSorted.bam
+
 
 
