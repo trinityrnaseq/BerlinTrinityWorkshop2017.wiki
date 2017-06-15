@@ -23,11 +23,11 @@ Visit <http://34.223.228.45/ws.html> to access our AWS computational resources.
 |       |           |                                                |
 |  Thursday, June 15  | morning   | [Statistical methods for differential expression analysis](diff_expression) [-slides-](docs/7_DifferentialExpression.pdf)|
 |                    | afternoon | [Transcript clustering and expression profiling](expression_profiling) |
+|   |   | [Methods for functional annotation](functional_annotation) [-slides-](8_FunctionalAnnotation.pdf) |
+|                    |  | [Trinotate and TrinotateWeb](trinotate) |
+|        | | [Functional enrichment analysis](functional_enrichment) |
 |                    |           |                 |
-|  Friday, June 16 | morning   | [Methods for functional annotation](functional_annotation) [-slides-](8_FunctionalAnnotation.pdf) |
-|                    | morning  | [Trinotate and TrinotateWeb](trinotate) |
-|        | afternoon | [Functional enrichment analysis](functional_enrichment) |
-|     |   | Review and custom data analyses |
+|   Friday, June 16  | morning  | Review and custom data analyses |
 |                    |           |                 |
 
 # Misc notes
