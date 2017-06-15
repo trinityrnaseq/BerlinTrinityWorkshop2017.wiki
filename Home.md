@@ -25,9 +25,9 @@ Visit <http://34.223.228.45/ws.html> to access our AWS computational resources.
 |                    | afternoon | [Transcript clustering and expression profiling](expression_profiling) |
 |   |   | [Methods for functional annotation](functional_annotation) [-slides-](docs/8_FunctionalAnnotation.pdf) |
 |                    |  | [Trinotate and TrinotateWeb](trinotate) |
-|        | | [Functional enrichment analysis](functional_enrichment) |
 |                    |           |                 |
-|   Friday, June 16  | morning  | Review and custom data analyses |
+|   Friday, June 16  | morning | [Functional enrichment analysis](functional_enrichment) |
+|   |   | Review and custom data analyses |
 |                    |           | [Comments on software installations for later use on different resources](installation_notes) |
 
 # Misc notes
