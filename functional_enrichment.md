@@ -67,6 +67,39 @@ See which files were just generated as a result:
 
 You should see GOseq.enriched and GOseq.depleted files for each of the sets of significantly upregulated transcripts.  If the set of upregulated transcripts is functionally enriched for certain Gene Ontology terms, they'll be reported in the .enriched file with significant enrichment FDR values.  If that same set of upregulated transcripts happens to be significantly depleted for certain functions, these functions will be identified in the corresponding .depleted file. 
 
+## Functional enrichment at the gene level
+
+It's better to do the functional enrichment at the gene level to avoid biasing the statistics towards genes with many alternatively spliced isoforms.
+
+To do so, enter your edgeR_genes/ directory.
+
+    % cd ~/workspace/edgeR_genes/
+
+Extract the GO terms based on the gene identifiers:
+
+    % /usr/local/src/Trinotate/util/extract_GO_assignments_from_Trinotate_xls.pl \
+       --Trinotate_xls ../Trinotate/Trinotate.xls -G -I > Trinotate.xls.gene_ontology
+
+Create a 'gene lengths' file as the expression-weighted average of transcript isoform lengths like so:
+
+    % ${TRINITY_HOME}/util/misc/TPM_weighted_gene_length.py \
+         --gene_trans_map ../Trinity.fasta.gene_trans_map \
+         --trans_lengths ../edgeR_trans/Trinity.seqLengths \
+         --TPM_matrix ../Trinity_trans.TMM.EXPR.matrix  > Trinity.gene_lengths.txt
+
+Now you can run the GOseq enrichment analysis:
+
+    %  $TRINITY_HOME/Analysis/DifferentialExpression/analyze_diff_expr.pl \
+            --matrix ../Trinity_genes.TMM.EXPR.matrix  \
+            --samples ../samples.txt  \
+            -P 1e-3 -C 2   \
+            --examine_GO_enrichment  \
+            --GO_annots Trinotate.xls.gene_ontology \
+            --gene_lengths Trinity.gene_lengths.txt
+
+
+## Do results concur with previously published study?
+
 In the [Linde et al. "Defining the transcriptomic landscape of Candida glabrata by RNA-Seq" paper](http://nar.oxfordjournals.org/content/43/3/1392.long) they mention "Within the GO category ‘heme binding’, 11 of 20 genes are DEGs (adjusted P-value = 6.19 × 10−3) indicating that C. glabrata cells reorder their iron homoeostasis in response to pH changes."  
 
 >Examining the various comparisons generating the "*UP.subset.GOseq.enriched" files, do you find 'heme' to be a category enriched?  Is the 'heme' category up-regulated or down-regulated in the ph8 condition?
