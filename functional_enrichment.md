@@ -58,7 +58,7 @@ Now, run GOseq on those transcripts that were defined as differentially expresse
           --samples ../samples.txt \
           -P 1e-3 -C 2 \
           --examine_GO_enrichment \
-          --GO_annots ../Trinotate/Trinotate.xls.gene_ontology --gene_lengths Trinity.seqLengths
+          --GO_annots Trinotate.xls.gene_ontology --gene_lengths Trinity.seqLengths
 
 
 See which files were just generated as a result:
